@@ -52,7 +52,10 @@ with sourced data.`).
 - Gratuit : 100 appels d'outils par jour et par adresse IP, puis erreur HTTP 429. `initialize` et
   `tools/list` ne comptent jamais.
 - Attribution obligatoire : chaque réponse porte un champ `attribution` à reprendre avec les données.
-- Usage commercial : accès pro sur demande,
+- Usage commercial : accès pro (licence commerciale, quotas élevés), à partir de 290 € HT par mois.
+  Essai gratuit de 14 jours, sans paiement : une clé pro limitée à 2 000 appels d'outils par jour,
+  à demander dans le
+  [formulaire](https://vuntum.com/fr/entreprise?depuis=github#demande). Détail de l'accès :
   [vuntum.com/fr/api-mcp#acces-pro](https://vuntum.com/fr/api-mcp#acces-pro).
 - Lecture seule : 32 outils, tous annotés `readOnlyHint: true`.
 - Textes en français par défaut, en anglais avec `locale: "en"`. 50 résultats au plus par appel.
@@ -208,8 +211,10 @@ get_robot answers with sourced data.`).
 - Free: 100 tool calls per day per IP address, then HTTP 429. `initialize` and `tools/list` never
   count.
 - Attribution is mandatory: every response carries an `attribution` field to reproduce with the data.
-- Commercial use: pro access on request,
-  [vuntum.com/fr/api-mcp#acces-pro](https://vuntum.com/fr/api-mcp#acces-pro).
+- Commercial use: pro access (commercial license, higher quotas), from €290 a month excl. VAT.
+  Free 14-day trial, no payment: a pro key capped at 2,000 tool calls a day, to ask for in the
+  [form](https://vuntum.com/en/business?depuis=github#demande). Details of the access:
+  [vuntum.com/en/api-mcp#acces-pro](https://vuntum.com/en/api-mcp#acces-pro).
 - Read-only: 32 tools, all annotated `readOnlyHint: true`.
 - Texts in French by default, in English with `locale: "en"`. At most 50 results per call.
 - Name in the official MCP registry: `com.vuntum/mcp`.
