@@ -16,7 +16,7 @@
     "start:http": "node dist/server-http.js"
   },
   "dependencies": {
-    "@electric-sql/pglite": "0.6.3",
+    "@electric-sql/pglite": "0.6.4",
     "@modelcontextprotocol/sdk": "1.32.3",
     "postgres": "4.3.0",
     "zod": "4.6.7"
